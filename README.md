@@ -5,6 +5,9 @@
 
 Проект разработан Бугаковой А.А., РТУ МИРЭА
 
+
+[Ссылка на лучшие модели и датасет OSM-RU](https://drive.google.com/drive/folders/1O-eTin31mpE5e_T2DsP93ZOTtqEztCxr?usp=sharing)
+
 ---
 
 ## Постановка задачи
